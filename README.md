@@ -1,16 +1,25 @@
-## Hi there 👋
+# Gabriel Mateus da Silva
 
-<!--
-**Broklynn/Broklynn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Desenvolvedor em formação focado em backend e integração de sistemas
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Tecnologias
+- Node.js
+- C#
+- JavaScript
+- Python
+- SQL Server
+- MySQL
+
+---
+
+## 📌 Projetos em destaque
+- 🌱 E.A.E – Estufa Automatizada IoT  
+- 🔐 Sistema de Login com Node.js  
+- 💰 Payroll Generator (Holerite)  
+
+---
+
+## 📫 Contato
+📧 gabriellbboy2011@gmail.com
